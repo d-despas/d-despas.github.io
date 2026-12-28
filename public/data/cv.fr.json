@@ -1,0 +1,155 @@
+{
+  "sections": [
+    {
+      "id": "formation",
+      "title": "FORMATION",
+      "variant": "danger",
+      "items": [
+        { "period": "2022-2026", "title": "Master of Science - Computer Science", "details": ["University of London"] },
+        { "period": "2019", "title": "Online Certificate Course - Applied Data Science", "details": ["EMERITUS and Columbia Engineering"] },
+        { "period": "2018-2019", "title": "Diplôme d’Etudes Supérieures Universitaires - Informatique et Information Médicale", "details": ["Aix-Marseille Université"] },
+        { "period": "2016-2017", "title": "Diplôme d'Université - Maladies Parasitaires et Tropicale", "details": ["Université Pierre et Marie Curie - Paris VI"] },
+        { "period": "2015-2016", "title": "Diplôme d'Université - Prise en Charge de l’Infection par le VIH, des Hépatites Chroniques B et C et des Infections Sexuellement Transmissibles", "details": ["Université de Bordeaux"] },
+        {
+          "period": "2015",
+          "title": "Thèse pour le Diplôme d’Etat de Docteur en Médecine",
+          "details": [
+            "Université de Bordeaux",
+            "Sujet : « Insuffisance de renseignements cliniques sur les prescriptions de biologie médicale. Points de vue croisés des prescripteurs et des biologistes. »",
+            "Directeur : Dr. J.-M. Pontaut",
+            "Mention Très Honorable avec les Félicitations du Jury."
+          ]
+        },
+        { "period": "2014-2015", "title": "Diplôme d'Université - Thérapeutique Anti-Infectieuse", "details": ["Université de Bordeaux"] },
+        { "period": "2012-2015", "title": "Diplôme d'Etudes Spécialisées - Médecine Générale", "details": ["Université Victor Segalen Bordeaux II"] },
+        { "period": "2010-2012", "title": "Diplôme d'Etudes Spécialisées - Biologie Médicale", "details": ["Université Victor Segalen Bordeaux II"] },
+        { "period": "2010", "title": "Examen National Classant", "details": [] },
+        { "period": "2003-2010", "title": "1er et 2ème Cycles des Etudes Médicales", "details": ["Université de Poitiers"] },
+        { "period": "2003", "title": "Baccalauréat Scientifique, Mention AB, Spécialité Mathématiques", "details": ["Lycée Marcelin Berthelot (Châtellerault)"] }
+      ]
+    },
+    {
+      "id": "fonctions",
+      "title": "FONCTIONS",
+      "variant": "info",
+      "groups": [
+        {
+          "subtitle": null,
+          "items": [
+            { "period": "2026-actuellement", "title": "Principal Knowledge Engineer", "details": ["F. Hoffmann-La Roche Ltd - Basel"] },
+            { "period": "2024-2026", "title": "Senior Knowledge Engineer", "details": ["F. Hoffmann-La Roche Ltd - Basel"] },
+            { "period": "2023-2024", "title": "Semantic Data Integration Expert", "details": ["F. Hoffmann-La Roche Ltd - Basel"] },
+            { "period": "2021-2023", "title": "Senior Medical Knowledge Engineer | Technology Lead HIS Kreuzlingen Site", "details": ["3M (Schweiz) GmbH - Kreuzlingen"] },
+            { "period": "2017-2021", "title": "Medical Knowledge Engineer", "details": ["3M (Schweiz) GmbH - Kreuzlingen"] },
+            { "period": "2016-2017", "title": "Assistant Spécialiste - Service de Médecine Interne", "details": ["Hopital Robert Boulin - Dr. O. Caubet (CH de Libourne)"] },
+            { "period": "2015-2016", "title": "Médecin de Prélèvement", "details": ["Etablissement Français du Sang Aquitaine Limousin"] },
+            { "period": "2015", "title": "Praticien Hospitalier Contractuel - Service de Médecine Interne", "details": ["Centre Hospitalier Intercommunal Marmande"] }
+          ]
+        },
+        {
+          "subtitle": "Interne en Médecine Générale",
+          "items": [
+            { "period": "2015", "title": "Interne en Médecine Interne", "details": ["Centre Hospitalier Intercommunal Marmande - Dr. C. Sarfati - Dr V. Naga"] },
+            { "period": "2015", "title": "Interne en Pédiatrie", "details": ["Centre Hospitalier Intercommunal Marmande - Dr. Y. Callaud"] },
+            { "period": "2014-2015", "title": "Interne en Gynécologie", "details": ["Centre Hospitalier Intercommunal Marmande - Dr. J.-R. Sassin"] },
+            { "period": "2014", "title": "Interne en Cardiologie", "details": ["Centre Hospitalier Intercommunal Marmande - Dr. D. Agnola"] },
+            { "period": "2013-2014", "title": "Interne en Maladies Infectieuses et Tropicales", "details": ["Hôpital Pellegrin - Pr. D. Neau (CHU de Bordeaux)"] },
+            { "period": "2013", "title": "Interne aux Urgences - SMUR", "details": ["Hôpital Samuel Pozzi - Dr. C. Idir (CH de Bergerac)"] },
+            { "period": "2012-2013", "title": "Stage chez le Praticien", "details": ["Dr. J.-M. Pontaut (Pessac) - Dr. T. Delmeule (Mérignac)"] }
+          ]
+        },
+        {
+          "subtitle": "Interne en Biologie Médicale",
+          "items": [
+            { "period": "2012", "title": "Interne en Bactériologie", "details": ["Hôpital Haut-Lévêque - Pr. F. Megraud (CHU de Bordeaux)"] },
+            { "period": "2011", "title": "Interne en Immunologie", "details": ["Hôpital Pellegrin - Pr. J.-F. Moreau (CHU de Bordeaux)"] },
+            { "period": "2010-2011", "title": "Interne en Biochimie", "details": ["Hôpital Haut-Lévêque - Pr. H. de Verneuil - Pr. P. Derache (CHU de Bordeaux)"] },
+            { "period": "2006-2010", "title": "Externe en Médecine", "details": ["Hôpital Jean-Bernard (CHU de Poitiers)"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recherche",
+      "title": "PARCOURS RECHERCHE",
+      "variant": "success",
+      "items": [
+        { "period": "2020", "title": "3M Circle of Technical Excellence and Innovation Award - Winner Individual Category", "details": [] },
+        {
+          "period": "2012",
+          "title": "Master 2 - Biologie Santé - Nutrition Humaine et Santé, Mention AB",
+          "details": [
+            "Université Bordeaux 1 - Université Bordeaux Segalen",
+            "Sujet : « Etude métabolomique sur le foie et l’intestin des effets du resvératrol et/ou de l’éthanol, en fonction du microbiote : des doses modérées modifient-elles les effets d’une insulinorésistance induite ? »",
+            "Centre de Résonance Magnétique des Systèmes Biologiques - CNRS UMR5536",
+            "Encadrant : Dr. M.-C. Beauvieux"
+          ]
+        },
+        {
+          "period": "2008",
+          "title": "Master 1 - Physiopathologie, Molécules Bioactives et Comportement",
+          "details": [
+            "Université de Poitiers",
+            "Sujet : « Etude de quelques marqueurs de différenciation et de prolifération dans les cirrhoses hépatiques »",
+            "Service d'Anatomie et Cytologie Pathologiques - Unité INSERM U927",
+            "Encadrant : Pr. P.-M. Levillain"
+          ]
+        },
+        { "period": "2006-2007", "title": "UE Mécanismes Fondamentaux de la Cancérogenèse (Université de Poitiers)", "details": [] },
+        { "period": "2005-2006", "title": "UE Méthodologie en Anatomie Pathologique (Université de Poitiers)", "details": [] },
+        { "period": "2004-2005", "title": "UE Biologie Moléculaire de la Cellule (Université de Poitiers)", "details": [] }
+      ]
+    },
+    {
+      "id": "enseignement",
+      "title": "ENSEIGNEMENT",
+      "variant": "warning",
+      "items": [
+        { "period": "2011-2013", "title": "Tutorat Internat Pharmacie (UFR Pharmacie - Victor Segalen Bordeaux II)", "details": ["Biochimie (14h de cours et 2h d’examens)"] },
+        {
+          "period": "2010-2011",
+          "title": "UE INT-2 Biologie Internat (UFR Pharmacie - Victor Segalen Bordeaux II)",
+          "details": ["Marqueurs Cardiaques (2h de cours)", "Biologie du Métabolisme Osseux (2h de cours)"]
+        },
+        { "period": "2004-2005", "title": "Tuteur de Physiologie (UFR Médecine Pharmacie - Poitiers)", "details": ["24h de cours et 9h d’examens"] }
+      ]
+    },
+    {
+      "id": "publications",
+      "title": "PUBLICATIONS",
+      "variant": "secondary",
+      "paragraphs": [
+        {
+          "text": "D. Despas. Insuffisance de renseignements cliniques sur les prescriptions de biologie médicale : points de vue croisés des prescripteurs et des biologistes. Médecine humaine et pathologie. 2015.",
+          "link": "https://dumas.ccsd.cnrs.fr/dumas-01223401"
+        },
+        {
+          "text": "M.-C. Beauvieux, H. Gin, C. Castain, D. Despas, E. Richard, P. Couzigou, J.-L. Gallis. P2095 Effets du fructose étudié par RMN en HRMAS du proton sur le foie de rat : le rapport choline/phosphocholine est-il un bon marqueur de la stéatose ? Diabetes & Metabolism. Volume 39, Supplement 1, 2013, Page A90. ISSN 1262-3636.",
+          "link": "https://doi.org/10.1016/S1262-3636(13)72005-6"
+        }
+      ]
+    },
+    {
+      "id": "associatif",
+      "title": "PARCOURS ASSOCIATIF",
+      "variant": "info",
+      "items": [
+        { "period": "2013-2015", "title": "Syndicat des Internes en Médecine Générale d’Aquitaine (S.I.M.G.A.)", "details": ["Trésorier (2013-2015)"] },
+        { "period": "2010-2012", "title": "Association des Internes des Hôpitaux de Bordeaux (A.I.H.B.)", "details": ["Secrétaire (2010-2011)", "Référent des Internes en Biologie Médicale (2011-2012)"] },
+        { "period": "2004-2007", "title": "Comité Régional des Étudiants en Médecine de Poitiers (C.R.E.M.)", "details": ["Vice-Président chargé de la Communication (2005-2007)", "Webmaster (2004-2005)"] }
+      ]
+    },
+    {
+      "id": "divers",
+      "title": "DIVERS",
+      "variant": "secondary",
+      "lines": [
+        { "label": "Langues", "text": "Français (langue maternelle), Anglais (Cambridge English: C1 Advanced - 12/2021), Allemand (B2)." },
+        { "label": "Informatique", "text": "Java, PHP, HTML, CSS, JavaScript, Groovy, Python, R, MySQL, Microsoft SQL Server, MongoDB, HSQLDB, SQLite, Eclipse, Git, Docker, Visual Studio Code, Confluence, Jira, Bootstrap, jQuery, AWS, Claude code, MCP." },
+        { "label": "Informatique Médicale & Terminologies", "text": "FHIR, HL7v2, SNOMED, ICD-10, ICD-O-3, LOINC, NCIT." },
+        { "label": "Sport", "text": "Course à pied, Tennis, Danse (Claquettes, Be Bop, Lindy Hop, Charleston)." },
+        { "label": "Loisirs", "text": "Astronomie, Astrophysique, Guitare classique, Piano." }
+      ]
+    }
+  ]
+}
