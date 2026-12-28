@@ -53,7 +53,7 @@
             { "period": "2015", "title": "Resident in Paediatrics", "details": ["Marmande Intercommunal Hospital Centre 🇫🇷 - Dr. Y. Callaud"] },
             { "period": "2014-2015", "title": "Resident in Gynaecology", "details": ["Marmande Intercommunal Hospital Centre 🇫🇷 - Dr. J.-R. Sassin"] },
             { "period": "2014", "title": "Resident in Cardiology", "details": ["Marmande Intercommunal Hospital Centre 🇫🇷 - Dr. D. Agnola"] },
-            { "period": "2013-2014", "title": "Resident in Infectious and Tropical Diseases", "details": ["Pellegrin Hospital - Prof. D. Neau (Bordeaux University Hospital 🇫🇷)"] },
+            { "period": "2013-2014", "title": "Resident in Infectious and Tropical Diseases", "details": ["Pellegrin Hospital - Prof. Dr. D. Neau (Bordeaux University Hospital 🇫🇷)"] },
             { "period": "2013", "title": "Emergency and Mobile Emergency Unit (SMUR) Resident", "details": ["Samuel Pozzi Hospital - Dr. C. Idir (Bergerac Hospital 🇫🇷)"] },
             { "period": "2012-2013", "title": "Practice-based Internship", "details": ["Dr. J.-M. Pontaut (Pessac 🇫🇷) - Dr. T. Delmeule (Mérignac 🇫🇷)"] }
           ]
@@ -61,9 +61,9 @@
         {
           "subtitle": "Resident in Laboratory Medicine",
           "items": [
-            { "period": "2012", "title": "Resident in Bacteriology", "details": ["Haut-Lévêque Hospital - Prof. F. Megraud (Bordeaux University Hospital 🇫🇷)"] },
-            { "period": "2011", "title": "Resident in Immunology", "details": ["Pellegrin Hospital - Prof. J.-F. Moreau (Bordeaux University Hospital 🇫🇷)"] },
-            { "period": "2010-2011", "title": "Resident in Biochemistry", "details": ["Haut-Lévêque Hospital - Prof. H. de Verneuil - Prof. P. Derache (Bordeaux University Hospital 🇫🇷)"] },
+            { "period": "2012", "title": "Resident in Bacteriology", "details": ["Haut-Lévêque Hospital - Prof. Dr. F. Megraud (Bordeaux University Hospital 🇫🇷)"] },
+            { "period": "2011", "title": "Resident in Immunology", "details": ["Pellegrin Hospital - Prof. Dr. J.-F. Moreau (Bordeaux University Hospital 🇫🇷)"] },
+            { "period": "2010-2011", "title": "Resident in Biochemistry", "details": ["Haut-Lévêque Hospital - Prof. Dr. H. de Verneuil - Prof. Dr. P. Derache (Bordeaux University Hospital 🇫🇷)"] },
             { "period": "2006-2010", "title": "Medical Student Clerkship", "details": ["Jean-Bernard Hospital (Poitiers University Hospital 🇫🇷)"] }
           ]
         }
@@ -91,7 +91,7 @@
             "University of Poitiers 🇫🇷",
             "Subject: \"Study of some differentiation and proliferation markers in liver cirrhoses\"",
             "Department of Pathological Anatomy and Cytology - INSERM Unit U927",
-            "Supervisor: Prof. P.-M. Levillain"
+            "Supervisor: Prof. Dr. P.-M. Levillain"
           ]
         },
         { "period": "2006-2007", "title": "Fundamental Mechanisms of Carcinogenesis Course (University of Poitiers 🇫🇷)", "details": [] },
