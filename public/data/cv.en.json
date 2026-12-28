@@ -1,0 +1,154 @@
+{
+  "sections": [
+    {
+      "id": "formation",
+      "title": "Education",
+      "variant": "danger",
+      "items": [
+        { "period": "2022-2026", "title": "Master of Science - Computer Science", "details": ["University of London - Birkbeck College 🇬🇧"] },
+        { "period": "2019", "title": "Online Certificate Course - Applied Data Science", "details": ["EMERITUS and Columbia Engineering 🇺🇸"] },
+        { "period": "2018-2019", "title": "\"Diplôme d'Etudes Supérieures Universitaires\" (~inter-university postgraduate diploma) - Computer Science and Medical Information", "details": ["Aix-Marseille University 🇫🇷"] },
+        { "period": "2016-2017", "title": "\"Diplôme d'Université\" (~inter-university certificate) - Parasitic and Tropical Diseases", "details": ["Pierre and Marie Curie University - Paris VI 🇫🇷"] },
+        { "period": "2015-2016", "title": "\"Diplôme d'Université\" (~inter-university certificate) - Management of HIV Infection, Chronic Hepatitis B and C and Sexually Transmitted Infections", "details": ["University of Bordeaux 🇫🇷"] },
+        {
+          "period": "2015",
+          "title": "M.D. Thesis (State Diploma of Doctor of Medicine)",
+          "details": [
+            "University of Bordeaux 🇫🇷",
+            "Subject: \"Insufficient clinical information on medical laboratory prescriptions. Cross-cutting views of prescribers and laboratory physicians.\"",
+            "Supervisor: Dr. J.-M. Pontaut",
+            "Mention Très Honorable avec les Félicitations du Jury (~highest French medical dissertation distinction)."
+          ]
+        },
+        { "period": "2014-2015", "title": "\"Diplôme d'Université\" (~inter-university certificate) - Anti-Infectious Therapeutics", "details": ["University of Bordeaux 🇫🇷"] },
+        { "period": "2012-2015", "title": "\"Diplôme d'Etudes Spécialisées\" (~specialty residency diploma) - General Medicine", "details": ["Victor Segalen Bordeaux II University 🇫🇷"] },
+        { "period": "2010-2012", "title": "\"Diplôme d'Etudes Spécialisées\" (~specialty residency diploma) - Laboratory Medicine", "details": ["Victor Segalen Bordeaux II University 🇫🇷"] },
+        { "period": "2010", "title": "National Ranking Examination", "details": [] },
+        { "period": "2003-2010", "title": "First and Second Cycles of Medical Studies", "details": ["University of Poitiers 🇫🇷"] },
+        { "period": "2003", "title": "Scientific Baccalaureate, Mention Assez Bien (~good), Mathematics Specialisation", "details": ["Marcelin Berthelot High School (Châtellerault 🇫🇷)"] }
+      ]
+    },
+    {
+      "id": "fonctions",
+      "title": "Positions",
+      "variant": "info",
+      "groups": [
+        {
+          "subtitle": null,
+          "items": [
+            { "period": "2026-present", "title": "Principal Knowledge Engineer", "details": ["F. Hoffmann-La Roche Ltd - Basel 🇨🇭"] },
+            { "period": "2024-2026", "title": "Senior Knowledge Engineer", "details": ["F. Hoffmann-La Roche Ltd - Basel 🇨🇭"] },
+            { "period": "2023-2024", "title": "Semantic Data Integration Expert", "details": ["F. Hoffmann-La Roche Ltd - Basel 🇨🇭"] },
+            { "period": "2021-2023", "title": "Senior Medical Knowledge Engineer | Technology Lead HIS Kreuzlingen Site", "details": ["3M (Schweiz) GmbH - Kreuzlingen 🇨🇭"] },
+            { "period": "2017-2021", "title": "Medical Knowledge Engineer", "details": ["3M (Schweiz) GmbH - Kreuzlingen 🇨🇭"] },
+            { "period": "2016-2017", "title": "Specialty Doctor - Internal Medicine Department", "details": ["Robert Boulin Hospital - Dr. O. Caubet (Libourne Hospital 🇫🇷)"] },
+            { "period": "2015-2016", "title": "Collection Physician", "details": ["French Blood Establishment Aquitaine Limousin 🇫🇷"] },
+            { "period": "2015", "title": "Contract Hospital Practitioner - Internal Medicine Department", "details": ["Marmande Intercommunal Hospital Centre 🇫🇷"] }
+          ]
+        },
+        {
+          "subtitle": "Resident in General Medicine",
+          "items": [
+            { "period": "2015", "title": "Resident in Internal Medicine", "details": ["Marmande Intercommunal Hospital Centre 🇫🇷 - Dr. C. Sarfati - Dr V. Naga"] },
+            { "period": "2015", "title": "Resident in Paediatrics", "details": ["Marmande Intercommunal Hospital Centre 🇫🇷 - Dr. Y. Callaud"] },
+            { "period": "2014-2015", "title": "Resident in Gynaecology", "details": ["Marmande Intercommunal Hospital Centre 🇫🇷 - Dr. J.-R. Sassin"] },
+            { "period": "2014", "title": "Resident in Cardiology", "details": ["Marmande Intercommunal Hospital Centre 🇫🇷 - Dr. D. Agnola"] },
+            { "period": "2013-2014", "title": "Resident in Infectious and Tropical Diseases", "details": ["Pellegrin Hospital - Prof. D. Neau (Bordeaux University Hospital 🇫🇷)"] },
+            { "period": "2013", "title": "Emergency and Mobile Emergency Unit (SMUR) Resident", "details": ["Samuel Pozzi Hospital - Dr. C. Idir (Bergerac Hospital 🇫🇷)"] },
+            { "period": "2012-2013", "title": "Practice-based Internship", "details": ["Dr. J.-M. Pontaut (Pessac 🇫🇷) - Dr. T. Delmeule (Mérignac 🇫🇷)"] }
+          ]
+        },
+        {
+          "subtitle": "Resident in Laboratory Medicine",
+          "items": [
+            { "period": "2012", "title": "Resident in Bacteriology", "details": ["Haut-Lévêque Hospital - Prof. F. Megraud (Bordeaux University Hospital 🇫🇷)"] },
+            { "period": "2011", "title": "Resident in Immunology", "details": ["Pellegrin Hospital - Prof. J.-F. Moreau (Bordeaux University Hospital 🇫🇷)"] },
+            { "period": "2010-2011", "title": "Resident in Biochemistry", "details": ["Haut-Lévêque Hospital - Prof. H. de Verneuil - Prof. P. Derache (Bordeaux University Hospital 🇫🇷)"] },
+            { "period": "2006-2010", "title": "Medical Student Clerkship", "details": ["Jean-Bernard Hospital (Poitiers University Hospital 🇫🇷)"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recherche",
+      "title": "Research Experience",
+      "variant": "success",
+      "items": [
+        { "period": "2020", "title": "3M Circle of Technical Excellence and Innovation Award - Winner Individual Category", "details": [] },
+        {
+          "period": "2012",
+          "title": "Master of Science (M2) - Health Biology - Human Nutrition and Health, Mention Assez Bien (~good)",
+          "details": ["Bordeaux 1 University - Bordeaux Segalen University 🇫🇷",
+            "Subject: \"Metabolomic study on the liver and intestines of the effects of resveratrol and/or ethanol, depending on the microbiota: do moderate doses modify the effects of induced insulin resistance?\"",
+            "Centre de Résonance Magnétique des Systèmes Biologiques - CNRS UMR5536",
+            "Supervisor: Dr. M.-C. Beauvieux"
+          ]
+        },
+        {
+          "period": "2008",
+          "title": "Master (M1) - Physiopathology, Bioactive Molecules and Behaviour",
+          "details": [
+            "University of Poitiers 🇫🇷",
+            "Subject: \"Study of some differentiation and proliferation markers in liver cirrhoses\"",
+            "Department of Pathological Anatomy and Cytology - INSERM Unit U927",
+            "Supervisor: Prof. P.-M. Levillain"
+          ]
+        },
+        { "period": "2006-2007", "title": "Fundamental Mechanisms of Carcinogenesis Course (University of Poitiers 🇫🇷)", "details": [] },
+        { "period": "2005-2006", "title": "Methodology in Pathological Anatomy Course (University of Poitiers 🇫🇷)", "details": [] },
+        { "period": "2004-2005", "title": "Cell Molecular Biology Course (University of Poitiers 🇫🇷)", "details": [] }
+      ]
+    },
+    {
+      "id": "enseignement",
+      "title": "Teaching",
+      "variant": "warning",
+      "items": [
+        { "period": "2011-2013", "title": "Pharmacy Intern Tutoring (Faculty of Pharmacy - Victor Segalen Bordeaux II 🇫🇷)", "details": ["Biochemistry (14 hours of lectures and 2 hours of examinations)"] },
+        {
+          "period": "2010-2011",
+          "title": "INT-2 Biology Internship Course (Faculty of Pharmacy - Victor Segalen Bordeaux II 🇫🇷)",
+          "details": ["Cardiac Markers (2 hours of lectures)", "Bone Metabolism Biology (2 hours of lectures)"]
+        },
+        { "period": "2004-2005", "title": "Physiology Tutor (Faculty of Medicine and Pharmacy - Poitiers 🇫🇷)", "details": ["24 hours of lectures and 9 hours of examinations"] }
+      ]
+    },
+    {
+      "id": "publications",
+      "title": "Publications",
+      "variant": "secondary",
+      "paragraphs": [
+        {
+          "text": "D. Despas. Insufficient clinical information on laboratory test requests. Point of views between prescribers and clinical biologists. Human medicine and pathology. 2015.",
+          "link": "https://dumas.ccsd.cnrs.fr/dumas-01223401"
+        },
+        {
+          "text": "M.-C. Beauvieux, H. Gin, C. Castain, D. Despas, E. Richard, P. Couzigou, J.-L. Gallis. P2095 Effects of fructose studied by HRMAS proton NMR on rat liver: is the choline/phosphocholine ratio a good marker of steatosis? Diabetes & Metabolism. Volume 39, Supplement 1, 2013, Page A90. ISSN 1262-3636.",
+          "link": "https://doi.org/10.1016/S1262-3636(13)72005-6"
+        }
+      ]
+    },
+    {
+      "id": "associatif",
+      "title": "Volunteer Experience",
+      "variant": "info",
+      "items": [
+        { "period": "2013-2015", "title": "Union of General Medicine Residents of Aquitaine 🇫🇷 (S.I.M.G.A.)", "details": ["Treasurer (2013-2015)"] },
+        { "period": "2010-2012", "title": "Association of Hospital Residents of Bordeaux 🇫🇷 (A.I.H.B.)", "details": ["Secretary (2010-2011)", "Representative of Laboratory Medicine Residents (2011-2012)"] },
+        { "period": "2004-2007", "title": "Regional Committee of Medical Students of Poitiers 🇫🇷 (C.R.E.M.)", "details": ["Vice-President in charge of Communication (2005-2007)", "Webmaster (2004-2005)"] }
+      ]
+    },
+    {
+      "id": "divers",
+      "title": "Miscellaneous",
+      "variant": "secondary",
+      "lines": [
+        { "label": "Languages", "text": "French (native), English (Cambridge English: C1 Advanced - 12/2021), German (B2)." },
+        { "label": "Computer Science", "text": "Java, PHP, HTML, CSS, JavaScript, Groovy, Python, R, MySQL, Microsoft SQL Server, MongoDB, HSQLDB, SQLite, Eclipse, Git, Docker, Visual Studio Code, Confluence, Jira, Bootstrap, jQuery, AWS, Claude code, MCP." },
+        { "label": "Medical Informatics & Terminologies", "text": "FHIR, HL7v2, SNOMED, ICD-10, ICD-O-3, LOINC, NCIT." },
+        { "label": "Sport", "text": "Running, Tennis, Dance (Tap, Be Bop, Lindy Hop, Charleston)." },
+        { "label": "Hobbies", "text": "Astronomy, Astrophysics, Classical guitar, Piano." }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react'
 import { Col, Nav, Row } from 'react-bootstrap'
 import { Github, Globe2, Linkedin } from 'react-bootstrap-icons'
 import { loadCv, type Cv, type CvSection } from './data'
+import { useT } from '../i18n/i18n'
+import { useLangParam } from '../routes/useLangParam'
 
 function Entry({ period, title, details, variant }: { period: string; title: string; details: string[]; variant?: string }) {
   return <div className="mb-3">
@@ -38,14 +40,16 @@ function SectionContent({ section }: { section: CvSection }) {
 }
 
 export default function CurriculumVitae() {
+  const lang = useLangParam()
+  const t = useT()
   const [cv, setCv] = useState<Cv | null>(null)
   const [error, setError] = useState<string | null>(null)
 
   const [activeId, setActiveId] = useState<string | null>(null)
 
   useEffect(() => {
-    loadCv('fr').then(setCv).catch(e => setError(String(e)))
-  }, [])
+    loadCv(lang).then(setCv).catch(e => setError(String(e)))
+  }, [lang])
 
   useEffect(() => {
     if (!cv) return
@@ -83,15 +87,15 @@ export default function CurriculumVitae() {
   }, [cv])
 
 
-  if (error) return <p className="text-danger m-3">Erreur de chargement du CV : {error}</p>
-  if (!cv) return <p className="m-3">Chargement…</p>
+  if (error) return <p className="text-danger m-3">{t('cv.error')} {error}</p>
+  if (!cv) return <p className="m-3">{t('cv.loading')}</p>
 
   return (
     <Row className="g-0">
       <Col md={3} xl={2} className="d-none d-md-block">
         <Nav id="cv-scrollspy" className="nav-pills flex-column align-items-stretch pt-1 pb-3 px-3 position-sticky shadow">
           <Nav.Item className="text-center mb-2 pt-2">
-            <Globe2 className="me-1" /> Zurich, Suisse
+            <Globe2 className="me-1" /> {t('cv.location')}
           </Nav.Item>
           {cv.sections.map(s => (
             <Nav.Item key={s.id}>

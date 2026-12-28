@@ -34,7 +34,9 @@ export interface Cv {
   sections: CvSection[]
 }
 
-export async function loadCv(lang: string = 'fr'): Promise<Cv> {
+import type { Lang } from '../i18n/langs'
+
+export async function loadCv(lang: Lang): Promise<Cv> {
   const response = await fetch(`${import.meta.env.BASE_URL}data/cv.${lang}.json`)
   if (!response.ok) throw new Error(`Failed to load CV: ${response.status}`)
   return response.json()

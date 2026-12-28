@@ -1,0 +1,10 @@
+{
+  "nav": {
+    "cv": { "fr": "Mon CV", "en": "My CV", "de": "Mein Lebenslauf" }
+  },
+  "cv": {
+    "loading": { "fr": "Chargement…", "en": "Loading…", "de": "Wird geladen…" },
+    "error": { "fr": "Erreur de chargement du CV :", "en": "Failed to load CV:", "de": "Fehler beim Laden des Lebenslaufs:" },
+    "location": { "fr": "Zurich, Suisse", "en": "Zurich, Switzerland", "de": "Zürich, Schweiz" }
+  }
+}

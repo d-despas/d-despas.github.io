@@ -1,0 +1,155 @@
+{
+  "sections": [
+    {
+      "id": "formation",
+      "title": "Ausbildung",
+      "variant": "danger",
+      "items": [
+        { "period": "2022-2026", "title": "Master of Science - Informatik", "details": ["University of London - Birkbeck College 🇬🇧"] },
+        { "period": "2019", "title": "Online-Zertifikatskurs - Angewandte Datenwissenschaft", "details": ["EMERITUS und Columbia Engineering 🇺🇸"] },
+        { "period": "2018-2019", "title": "\"Diplôme d'Etudes Supérieures Universitaires\" (~interuniversitäres postgraduales Diplom) - Informatik und medizinische Information", "details": ["Universität Aix-Marseille 🇫🇷"] },
+        { "period": "2016-2017", "title": "\"Diplôme d'Université\" (~interuniversitäres Zertifikat) - Parasitäre und tropische Erkrankungen", "details": ["Universität Pierre und Marie Curie - Paris VI 🇫🇷"] },
+        { "period": "2015-2016", "title": "\"Diplôme d'Université\" (~interuniversitäres Zertifikat) - Behandlung der HIV-Infektion, der chronischen Hepatitis B und C sowie sexuell übertragbarer Infektionen", "details": ["Universität Bordeaux 🇫🇷"] },
+        {
+          "period": "2015",
+          "title": "Dissertation zum Staatsexamen als Doktor der Medizin",
+          "details": [
+            "Universität Bordeaux 🇫🇷",
+            "Thema: „Unzureichende klinische Angaben bei verordnungen für die medizinische Laboratoriumsdiagnostik. Gegenüberstellung der Sichtweisen von Verordnenden und Laborärzten.“",
+            "Betreuer: Dr. med. J.-M. Pontaut",
+            "Prädikat „Très Honorable avec les Félicitations du Jury“ (~summa cum laude)."
+          ]
+        },
+        { "period": "2014-2015", "title": "\"Diplôme d'Université\" (~interuniversitäres Zertifikat) - Antiinfektive Therapie", "details": ["Universität Bordeaux 🇫🇷"] },
+        { "period": "2012-2015", "title": "\"Diplôme d'Etudes Spécialisées\" (~Facharztdiplom) - Allgemeinmedizin", "details": ["Universität Victor Segalen Bordeaux II 🇫🇷"] },
+        { "period": "2010-2012", "title": "\"Diplôme d'Etudes Spécialisées\" (~Facharztdiplom) - Labormedizin", "details": ["Universität Victor Segalen Bordeaux II 🇫🇷"] },
+        { "period": "2010", "title": "Nationales Klassifizierungsexamen", "details": [] },
+        { "period": "2003-2010", "title": "Erster und zweiter Abschnitt des Medizinstudiums", "details": ["Universität Poitiers 🇫🇷"] },
+        { "period": "2003", "title": "Naturwissenschaftliches Abitur, Mention Assez Bien (~gut), Schwerpunkt Mathematik", "details": ["Lycée Marcelin Berthelot (Châtellerault 🇫🇷)"] }
+      ]
+    },
+    {
+      "id": "fonctions",
+      "title": "Berufserfahrung",
+      "variant": "info",
+      "groups": [
+        {
+          "subtitle": null,
+          "items": [
+            { "period": "2026-heute", "title": "Principal Knowledge Engineer", "details": ["F. Hoffmann-La Roche Ltd - Basel 🇨🇭"] },
+            { "period": "2024-2026", "title": "Senior Knowledge Engineer", "details": ["F. Hoffmann-La Roche Ltd - Basel 🇨🇭"] },
+            { "period": "2023-2024", "title": "Semantic Data Integration Expert", "details": ["F. Hoffmann-La Roche Ltd - Basel 🇨🇭"] },
+            { "period": "2021-2023", "title": "Senior Medical Knowledge Engineer | Technology Lead Standort HIS Kreuzlingen", "details": ["3M (Schweiz) GmbH - Kreuzlingen 🇨🇭"] },
+            { "period": "2017-2021", "title": "Medical Knowledge Engineer", "details": ["3M (Schweiz) GmbH - Kreuzlingen 🇨🇭"] },
+            { "period": "2016-2017", "title": "Allgemeinarzt - Abteilung Innere Medizin", "details": ["Krankenhaus Robert Boulin - Dr. med. O. Caubet (Krankenhaus Libourne 🇫🇷)"] },
+            { "period": "2015-2016", "title": "Arzt für Blutspenden", "details": ["Etablissement Français du Sang Aquitaine Limousin 🇫🇷"] },
+            { "period": "2015", "title": "Vertragskrankenhausarzt - Abteilung Innere Medizin", "details": ["Krankenhauszentrum Marmande 🇫🇷"] }
+          ]
+        },
+        {
+          "subtitle": "Assistenzarzt in der Allgemeinmedizin",
+          "items": [
+            { "period": "2015", "title": "Assistenzarzt in der Inneren Medizin", "details": ["Krankenhauszentrum Marmande 🇫🇷 - Dr. med. C. Sarfati - Dr. med. V. Naga"] },
+            { "period": "2015", "title": "Assistenzarzt in der Pädiatrie", "details": ["Krankenhauszentrum Marmande 🇫🇷 - Dr. med. Y. Callaud"] },
+            { "period": "2014-2015", "title": "Assistenzarzt in der Gynäkologie", "details": ["Krankenhauszentrum Marmande 🇫🇷 - Dr. med. J.-R. Sassin"] },
+            { "period": "2014", "title": "Assistenzarzt in der Kardiologie", "details": ["Krankenhauszentrum Marmande 🇫🇷 - Dr. med. D. Agnola"] },
+            { "period": "2013-2014", "title": "Assistenzarzt für Infektions- und Tropenkrankheiten", "details": ["Krankenhaus Pellegrin - Prof. D. Neau (Universitätsklinikum Bordeaux 🇫🇷)"] },
+            { "period": "2013", "title": "Assistenzarzt auf der Notfallaufnahme - Notarzt-Einheit (SMUR)", "details": ["Krankenhaus Samuel Pozzi - Dr. med. C. Idir (Krankenhaus Bergerac 🇫🇷)"] },
+            { "period": "2012-2013", "title": "Praxispraktikum", "details": ["Dr. med. J.-M. Pontaut (Pessac 🇫🇷) - Dr. med. T. Delmeule (Mérignac 🇫🇷)"] }
+          ]
+        },
+        {
+          "subtitle": "Assistenzarzt in der Labormedizin",
+          "items": [
+            { "period": "2012", "title": "Assistenzarzt in der Bakteriologie", "details": ["Krankenhaus Haut-Lévêque - Prof. Dr. med. F. Megraud (Universitätsklinikum Bordeaux 🇫🇷)"] },
+            { "period": "2011", "title": "Assistenzarzt in der Immunologie", "details": ["Krankenhaus Pellegrin - Prof. Dr. med. J.-F. Moreau (Universitätsklinikum Bordeaux 🇫🇷)"] },
+            { "period": "2010-2011", "title": "Assistenzarzt in der Biochemie", "details": ["Krankenhaus Haut-Lévêque - Prof. Dr. med. H. de Verneuil - Prof. Dr. P. Derache (Universitätsklinikum Bordeaux 🇫🇷)"] },
+            { "period": "2006-2010", "title": "Praktikum im Medizinstudium", "details": ["Krankenhaus Jean-Bernard (Universitätsklinikum Poitiers 🇫🇷)"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recherche",
+      "title": "Wissenschaftlicher Werdegang",
+      "variant": "success",
+      "items": [
+        { "period": "2020", "title": "3M Circle of Technical Excellence and Innovation Award - Gewinner Einzelkategorie", "details": [] },
+        {
+          "period": "2012",
+          "title": "Master 2 - Biowissenschaften - Humane Ernährung und Gesundheit, Mention Assez Bien (~gut)",
+          "details": [
+            "Universität Bordeaux 1 - Universität Bordeaux Segalen 🇫🇷",
+            "Thema: „Metabolomische Studie über die Wirkung von Resveratrol und/oder Ethanol auf Leber und Darm in Abhängigkeit vom Mikrobiot: Modifizieren moderate Dosen die Wirkungen einer induzierten Insulinresistenz?“",
+            "Centre de Résonance Magnétique des Systèmes Biologiques - CNRS UMR5536",
+            "Betreuer: Dr. M.-C. Beauvieux"
+          ]
+        },
+        {
+          "period": "2008",
+          "title": "Master 1 - Pathophysiologie, bioaktive Moleküle und Verhalten",
+          "details": [
+            "Universität Poitiers 🇫🇷",
+            "Thema: „Untersuchung einiger Differenzierungs- und Proliferationsmarker bei Leberzirrhosen“",
+            "Abteilung für Anatomie und Zytopathologie - INSERM Einheit U927",
+            "Betreuer: Prof. Dr. med. P.-M. Levillain"
+          ]
+        },
+        { "period": "2006-2007", "title": "Lehreinheit Grundlegende Mechanismen der Karzinogenese (Universität Poitiers 🇫🇷)", "details": [] },
+        { "period": "2005-2006", "title": "Lehreinheit Methodik der pathologischen Anatomie (Universität Poitiers 🇫🇷)", "details": [] },
+        { "period": "2004-2005", "title": "Lehreinheit Molekularbiologie der Zelle (Universität Poitiers 🇫🇷)", "details": [] }
+      ]
+    },
+    {
+      "id": "enseignement",
+      "title": "Lehrtätigkeit",
+      "variant": "warning",
+      "items": [
+        { "period": "2011-2013", "title": "Tutor für Pharmazie-Assistenzärzte (Fakultät für Pharmazie - Victor Segalen Bordeaux II 🇫🇷)", "details": ["Biochemie (14 Stunden Unterricht und 2 Stunden Prüfungen)"] },
+        {
+          "period": "2010-2011",
+          "title": "Lehreinheit INT-2 Biologie für Assistenzärzte (Fakultät für Pharmazie - Victor Segalen Bordeaux II 🇫🇷)",
+          "details": ["Herzmarker (2 Stunden Unterricht)", "Biologie des Knochenstoffwechsels (2 Stunden Unterricht)"]
+        },
+        { "period": "2004-2005", "title": "Tutor für Physiologie (Fakultät für Medizin und Pharmazie - Poitiers 🇫🇷)", "details": ["24 Stunden Unterricht und 9 Stunden Prüfungen"] }
+      ]
+    },
+    {
+      "id": "publications",
+      "title": "Publikationen",
+      "variant": "secondary",
+      "paragraphs": [
+        {
+          "text": "D. Despas. Unzureichende klinische Angaben bei Verordnungen für die medizinische Laboratoriumsdiagnostik: Gegenüberstellung der Sichtweisen von Verordnenden und Laborärzten. Humanmedizin und Pathologie. 2015.",
+          "link": "https://dumas.ccsd.cnrs.fr/dumas-01223401"
+        },
+        {
+          "text": "M.-C. Beauvieux, H. Gin, C. Castain, D. Despas, E. Richard, P. Couzigou, J.-L. Gallis. P2095 Effekte von Fructose, untersucht mittels HRMAS-Protonen-NMR an der Rattenleber: Ist das Cholin/Phosphocholin-Verhältnis ein guter Marker für Steatose? Diabetes & Metabolism. Band 39, Supplement 1, 2013, Seite A90. ISSN 1262-3636.",
+          "link": "https://doi.org/10.1016/S1262-3636(13)72005-6"
+        }
+      ]
+    },
+    {
+      "id": "associatif",
+      "title": "Ehrenamtliches Engagement",
+      "variant": "info",
+      "items": [
+        { "period": "2013-2015", "title": "Verband der Assistenzärzte für Allgemeinmedizin von Aquitanien 🇫🇷 (S.I.M.G.A.)", "details": ["Schatzmeister (2013-2015)"] },
+        { "period": "2010-2012", "title": "Verein der Krankenhausassistenärzte von Bordeaux 🇫🇷 (A.I.H.B.)", "details": ["Sekretär (2010-2011)", "Beauftragter der Assistenzärzte in der Labormedizin (2011-2012)"] },
+        { "period": "2004-2007", "title": "Regionalausschuss der Medizinstudierenden von Poitiers 🇫🇷 (C.R.E.M.)", "details": ["Vizepräsident für Kommunikation (2005-2007)", "Webmaster (2004-2005)"] }
+      ]
+    },
+    {
+      "id": "divers",
+      "title": "Sonstiges",
+      "variant": "secondary",
+      "lines": [
+        { "label": "Sprachen", "text": "Französisch (Muttersprache), Englisch (Cambridge English: C1 Advanced - 12/2021), Deutsch (B2)." },
+        { "label": "Informatik", "text": "Java, PHP, HTML, CSS, JavaScript, Groovy, Python, R, MySQL, Microsoft SQL Server, MongoDB, HSQLDB, SQLite, Eclipse, Git, Docker, Visual Studio Code, Confluence, Jira, Bootstrap, jQuery, AWS, Claude code, MCP." },
+        { "label": "Medizinische Informatik & Terminologien", "text": "FHIR, HL7v2, SNOMED, ICD-10, ICD-O-3, LOINC, NCIT." },
+        { "label": "Sport", "text": "Laufen, Tennis, Tanz (Stepptanz, Be Bop, Lindy Hop, Charleston)." },
+        { "label": "Hobbys", "text": "Astronomie, Astrophysik, klassische Gitarre, Klavier." }
+      ]
+    }
+  ]
+}
