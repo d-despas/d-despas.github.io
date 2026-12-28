@@ -1,4 +1,4 @@
 .section-anchor {
-    padding-top: 75px;
+    padding-top: calc(75px + 1.5rem);
     margin-top: -75px;
 }

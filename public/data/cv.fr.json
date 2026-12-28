@@ -2,10 +2,10 @@
   "sections": [
     {
       "id": "formation",
-      "title": "FORMATION",
+      "title": "Formation",
       "variant": "danger",
       "items": [
-        { "period": "2022-2026", "title": "Master of Science - Computer Science", "details": ["University of London"] },
+        { "period": "2022-2026", "title": "Master of Science - Computer Science", "details": ["University of London - Birkbeck College"] },
         { "period": "2019", "title": "Online Certificate Course - Applied Data Science", "details": ["EMERITUS and Columbia Engineering"] },
         { "period": "2018-2019", "title": "Diplôme d’Etudes Supérieures Universitaires - Informatique et Information Médicale", "details": ["Aix-Marseille Université"] },
         { "period": "2016-2017", "title": "Diplôme d'Université - Maladies Parasitaires et Tropicale", "details": ["Université Pierre et Marie Curie - Paris VI"] },
@@ -30,7 +30,7 @@
     },
     {
       "id": "fonctions",
-      "title": "FONCTIONS",
+      "title": "Fonctions",
       "variant": "info",
       "groups": [
         {
@@ -71,7 +71,7 @@
     },
     {
       "id": "recherche",
-      "title": "PARCOURS RECHERCHE",
+      "title": "Parcours Recherche",
       "variant": "success",
       "items": [
         { "period": "2020", "title": "3M Circle of Technical Excellence and Innovation Award - Winner Individual Category", "details": [] },
@@ -102,7 +102,7 @@
     },
     {
       "id": "enseignement",
-      "title": "ENSEIGNEMENT",
+      "title": "Enseignement",
       "variant": "warning",
       "items": [
         { "period": "2011-2013", "title": "Tutorat Internat Pharmacie (UFR Pharmacie - Victor Segalen Bordeaux II)", "details": ["Biochimie (14h de cours et 2h d’examens)"] },
@@ -116,7 +116,7 @@
     },
     {
       "id": "publications",
-      "title": "PUBLICATIONS",
+      "title": "Publications",
       "variant": "secondary",
       "paragraphs": [
         {
@@ -131,7 +131,7 @@
     },
     {
       "id": "associatif",
-      "title": "PARCOURS ASSOCIATIF",
+      "title": "Parcours Associatif",
       "variant": "info",
       "items": [
         { "period": "2013-2015", "title": "Syndicat des Internes en Médecine Générale d’Aquitaine (S.I.M.G.A.)", "details": ["Trésorier (2013-2015)"] },
@@ -141,7 +141,7 @@
     },
     {
       "id": "divers",
-      "title": "DIVERS",
+      "title": "Divers",
       "variant": "secondary",
       "lines": [
         { "label": "Langues", "text": "Français (langue maternelle), Anglais (Cambridge English: C1 Advanced - 12/2021), Allemand (B2)." },
